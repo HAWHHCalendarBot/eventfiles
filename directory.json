@@ -2496,7 +2496,7 @@
 					"subDirectories": {
 						"1. Semester": {
 							"subDirectories": {
-								"M-01 Concepts and Dimensions of Health Sciences and Public Health and Basic Statistics and Basic Epidemiology / Gesundheitwissenschaften: Konzepte und Dimensionen mit Grundlagen in Statistik und Epidemiologie": {
+								"M-01 Concepts and Dimensions of Health Sciences and Public Health and Basic Statistics and Basic Epidemiology / Gesundheitswissenschaften: Konzepte und Dimensionen mit Grundlagen in Statistik und Epidemiologie": {
 									"events": {
 										"24398_1": "M1-V1 (Concepts and Dimensions of Health Sciences and Public Health)",
 										"24285_1": "M1-V2 (Basic Statistics and Basic Epidemiology)"
@@ -9432,15 +9432,6 @@
 						},
 						"2. Semester": {
 							"subDirectories": {
-								"Mathematik 2": {
-									"events": {
-										"41736_1": "Mathe2/01 (Mathematik 2)",
-										"41736_2": "Mathe2/02 (Mathematik 2)",
-										"41736_3": "Mathe2/03 (Mathematik 2)",
-										"41736_4": "Mathe2/04 (Mathematik 2)",
-										"41736_5": "Mathe2/05 (Mathematik 2)"
-									}
-								},
 								"M-09 Organische Chemie": {
 									"subDirectories": {
 										"Chemie Praktikum": {
