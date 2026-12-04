@@ -166,5 +166,12 @@
 		"description": "Dozent: Prof. Dr. Michael Röther\nTeilnehmer/-innen: ? / 36\nRhythmus: wöchentlich\n\nOriginaler Titel: Regenerative Energien ^ RE",
 		"startTime": "2026-12-03T15:55:00",
 		"endTime": "2026-12-03T19:10:00"
+	},
+	{
+		"name": "RE (Regenerative Energien)",
+		"location": "6.60, Berliner Tor 7",
+		"description": "Dozent: Prof. Dr. Michael Röther\nTeilnehmer/-innen: ? / 36\nRhythmus: Einzeltermin\n\nOriginaler Titel: Regenerative Energien ^ RE",
+		"startTime": "2027-01-21T15:55:00",
+		"endTime": "2027-01-21T19:10:00"
 	}
 ]
