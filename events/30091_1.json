@@ -72,6 +72,13 @@
 	{
 		"name": "OP (Objektorientierte Programmierung)",
 		"location": "1.13, Berliner Tor 5",
+		"description": "Dozent: Prof. Dr. Henning Dierks\nTeilnehmer/-innen: ? / 60\nRhythmus: wöchentlich\n\nOriginaler Titel: Objektorientierte Programmierung ^ OP",
+		"startTime": "2026-12-15T08:10:00",
+		"endTime": "2026-12-15T11:25:00"
+	},
+	{
+		"name": "OP (Objektorientierte Programmierung)",
+		"location": "1.13, Berliner Tor 5",
 		"description": "Dozent: Prof. Dr. Henning Dierks\nTeilnehmer/-innen: ? / 60\nRhythmus: Einzeltermin\n\nOriginaler Titel: Objektorientierte Programmierung ^ OP",
 		"startTime": "2027-01-05T08:10:00",
 		"endTime": "2027-01-05T11:25:00"
