@@ -47,5 +47,12 @@
 		"description": "Dozent: Prof. Dr. Veit Dominik Kunz\nRhythmus: wöchentlich\n\nOriginaler Titel: Messtechnik ^ Vorlesung Gefahrenabwehr",
 		"startTime": "2026-11-18T14:30:00",
 		"endTime": "2026-11-18T17:45:00"
+	},
+	{
+		"name": "MsT (Messtechnik)",
+		"location": "N5.17, Ulmenliet 20, Hauptgebäude",
+		"description": "Dozent: Prof. Dr. Veit Dominik Kunz\nRhythmus: Einzeltermin\n\nOriginaler Titel: Messtechnik ^ Vorlesung Gefahrenabwehr",
+		"startTime": "2026-12-09T14:30:00",
+		"endTime": "2026-12-09T17:45:00"
 	}
 ]
