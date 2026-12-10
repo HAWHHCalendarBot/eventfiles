@@ -96,5 +96,12 @@
 		"description": "Dozent: Prof. Dr.-Ing. Sebastian Timmerberg\nTeilnehmer/-innen: ? / 30\nRhythmus: wöchentlich\n\nOriginaler Titel: Energiewirtschaft und Wirtschaftlichkeitsrechnung",
 		"startTime": "2027-01-21T08:30:00",
 		"endTime": "2027-01-21T10:00:00"
+	},
+	{
+		"name": "EWWR (Energiewirtschaft und Wirtschaftlichkeitsrechnung)",
+		"location": "1.09, Ulmenliet 20, Hauptgebäude",
+		"description": "Dozent: Prof. Dr.-Ing. Sebastian Timmerberg\nTeilnehmer/-innen: ? / 30\nRhythmus: Einzeltermin\n\nOriginaler Titel: Energiewirtschaft und Wirtschaftlichkeitsrechnung",
+		"startTime": "2026-12-10T12:30:00",
+		"endTime": "2026-12-10T15:00:00"
 	}
 ]
