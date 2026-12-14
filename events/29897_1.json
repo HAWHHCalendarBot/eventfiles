@@ -75,5 +75,12 @@
 		"description": "Dozent: Prof. Dr.-Ing. Ulfert Meiners\nTeilnehmer/-innen: ? / 30\nRhythmus: wöchentlich\n\nOriginaler Titel: Embedded Control ^ EC",
 		"startTime": "2026-12-15T08:10:00",
 		"endTime": "2026-12-15T11:25:00"
+	},
+	{
+		"name": "EC (Embedded Control)",
+		"location": "110, Stiftstraße 69",
+		"description": "Dozent: Prof. Dr.-Ing. Ulfert Meiners\nTeilnehmer/-innen: 20 / 30\nRhythmus: Einzeltermin\n\nOriginaler Titel: Embedded Control ^ EC",
+		"startTime": "2027-01-12T09:00:00",
+		"endTime": "2027-01-12T11:25:00"
 	}
 ]
