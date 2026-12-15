@@ -96,5 +96,19 @@
 		"description": "Dozent: Dr. Andreas Edom\nRhythmus: wöchentlich\n\nOriginaler Titel: Mechanische Kabinensysteme ^PG1: BFL5_K+KS (Edom)",
 		"startTime": "2027-01-19T12:15:00",
 		"endTime": "2027-01-19T15:30:00"
+	},
+	{
+		"name": "MKS (Mechanische Kabinensysteme)",
+		"location": "4.16, Berliner Tor 5",
+		"description": "Dozent: Dr. Andreas Edom\nRhythmus: Einzeltermin\n\nOriginaler Titel: Mechanische Kabinensysteme ^PG1: BFL5_K+KS (Edom)",
+		"startTime": "2026-12-17T08:30:00",
+		"endTime": "2026-12-17T11:45:00"
+	},
+	{
+		"name": "MKS (Mechanische Kabinensysteme)",
+		"location": "4.16, Berliner Tor 5",
+		"description": "Dozent: Dr. Andreas Edom\nRhythmus: Einzeltermin\n\nOriginaler Titel: Mechanische Kabinensysteme ^PG1: BFL5_K+KS (Edom)",
+		"startTime": "2027-01-21T08:30:00",
+		"endTime": "2027-01-21T11:45:00"
 	}
 ]
