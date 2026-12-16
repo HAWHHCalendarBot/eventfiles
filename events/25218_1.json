@@ -47,5 +47,12 @@
 		"description": "Dozent: Prof. Dr. Birger Anspach\nTeilnehmer/-innen: ? / 30\nRhythmus: wöchentlich\n\nOriginaler Titel: Purification Techniques",
 		"startTime": "2027-01-20T12:30:00",
 		"endTime": "2027-01-20T16:00:00"
+	},
+	{
+		"name": "PT (Purification Techniques)",
+		"location": "N2.24, Ulmenliet 20, Hauptgebäude",
+		"description": "Dozent: Prof. Dr. Birger Anspach\nTeilnehmer/-innen: ? / 30\nRhythmus: Einzeltermin\n\nOriginaler Titel: Purification Techniques",
+		"startTime": "2027-01-07T12:30:00",
+		"endTime": "2027-01-07T16:00:00"
 	}
 ]
